@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    line-height: 1.6;
+    color: #333;
+  }
+
+  header {
+    background: #111;
+    color: #fff;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+  }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    background: #222;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    color: #fff;
+    padding: 1rem;
+    text-decoration: none;
+  }
+
+  nav a:hover {
+    background: #444;
+  }
+
+  section {
+    padding: 2rem 1rem;
+    max-width: 1000px;
+    margin: auto;
+  }
+
+  h2 {
+    margin-bottom: 1rem;
+    color: #111;
+  }
+
+  .skills span {
+    display: inline-block;
+    background: #eee;
+    margin: 5px;
+    padding: 8px 12px;
+    border-radius: 20px;
+  }
+
+  .card {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: #111;
+    color: #fff;
+  }
+
+  .contact a {
+    display: block;
+    margin: 5px 0;
+    color: #0066cc;
+    text-decoration: none;
+  }
+
+  @media (min-width: 768px) {
+    header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="your-photo.jpg" alt="Profile Photo">
+  <h1>Your Name</h1>
+  <p>Your Title / Role</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About</h2>
+  <p>Write a short summary about yourself based on your resume. Highlight your background, interests, and goals.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Skill 1</span>
+    <span>Skill 2</span>
+    <span>Skill 3</span>
+    <span>Skill 4</span>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Job Title - Company</h3>
+    <p><em>Duration</em></p>
+    <p>Describe your responsibilities and achievements.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card">
+    <h3>Project Name</h3>
+    <p>Short description of the project.</p>
+    <p><a href="#">Project Link</a></p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <a href="mailto:your@email.com">your@email.com</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">GitHub</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Your Name</p>
+</footer>
+
+</body>
+</html>
